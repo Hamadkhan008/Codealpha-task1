@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Calculator App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="dark">
+
+  <!-- Header Section -->
+  <div class="header">
+    <div class="logo">🧮</div>
+    <h1 class="title">Smart Calculator</h1>
+    <p class="subtitle">Fast • Simple • Accurate</p>
+
+    <button id="themeToggle" class="theme-toggle">
+      🌙 Dark Mode
+    </button>
+  </div>
+
+  <!-- Calculator -->
+  <div class="calculator">
+    <div id="display" class="display">0</div>
+
+    <div class="buttons">
+      <button class="clear" data-action="clear">C</button>
+      <button data-action="delete">⌫</button>
+      <button class="operator">%</button>
+      <button class="operator">/</button>
+
+      <button>7</button>
+      <button>8</button>
+      <button>9</button>
+      <button class="operator">*</button>
+
+      <button>4</button>
+      <button>5</button>
+      <button>6</button>
+      <button class="operator">-</button>
+
+      <button>1</button>
+      <button>2</button>
+      <button>3</button>
+      <button class="operator">+</button>
+
+      <button>0</button>
+      <button>.</button>
+      <button class="equal">=</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
